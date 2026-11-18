@@ -1,0 +1,46 @@
+<!--
+1. Doctype manquant : le navigateur ne sait pas quelle version de HTML utiliser et peut mal afficher la page.
+2. Balises croisées (strong et p) : le code HTML n'est pas bien fermé, ce qui casse la structure du document.
+3. Balise hr dans un p : un paragraphe ne peut pas contenir un élément de bloc, ce qui coupe le texte par erreur.
+4. Doublon d'id ("info") : un identifiant doit être unique par page pour éviter les conflits en CSS et JavaScript.
+5. Valeur d'attribut sans guillemets : sans guillemets, le navigateur prend les espaces pour d'autres attributs invalides.
+6. Texte après </html> : tout le contenu visible doit obligatoirement être placé dans le body.
+7. Attribut lang manquant sur html : les lecteurs d'écran et moteurs de recherche ne connaissent pas la langue de la page.
+-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Page à corriger</title>
+</head>
+<body>
+  <ul>
+  <li><a href="index.html">Accueil</a></li>
+  <li><a href="page2.html">À propos</a></li>
+  <li><a href="page3.html">Contact</a></li>
+</ul>
+
+<hr>
+  <p>Bienvenue au <strong>club de code.</strong></p>
+  
+  <p>Nos ateliers ont lieu le mercredi</p>
+  <hr>
+  <p>de 14 h à 17 h.</p>
+  
+  <p class="info">Salle B12</p>
+  <p class="info">Ouverts à tous les niveaux</p>
+  
+  <p title="horaires du club">Entrée libre</p>
+  
+  <p>Contact : club@tek-up.tn<br>Tél. : 70 000 000</p>
+  
+  <p>Texte ajouté après la fin du document</p>
+  <footer>
+  <a href="mailto:club@tek-up.tn?subject=Demande%20d'information">Email</a>
+  <br>
+  <a href="tel:+21670000000">Téléphone</a>
+  <br>
+  <small>© 2026 Club de code</small>
+</footer>
+</body>
+</html>
