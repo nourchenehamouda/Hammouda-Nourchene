@@ -1,79 +1,390 @@
+
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="description"
-      content="Découvrez les étapes et les conditions pour rejoindre le club IEEE."
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Inscription IEEE</title>
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <body>
-    <!-- Menu commun -->
-    <ul>
-      <li><a href="index.html">Accueil</a></li>
-      <li><a href="activites.html">Activités</a></li>
-      <li><a href="inscription.html" aria-current="page">Inscription</a></li>
-    </ul>
+  <meta
+    name="description"
+    content="Inscrivez-vous au TEK-UP Code Club : formulaire d'inscription et conditions pour rejoindre le club."
+  >
 
-    <hr />
+  <meta name="author" content="Maram Guenouati">
 
-    <h1>Inscription au Club IEEE</h1>
+  <title>Inscription — TEK-UP Code Club</title>
 
-    <p>
-      Rejoignez notre club pour développer vos compétences, participer à des
-      projets et découvrir de nouvelles technologies.
-    </p>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-    <!-- Étapes d'inscription -->
-    <h2>Étapes d'inscription</h2>
+<body>
 
-    <ol>
-      <li>Consulter les activités proposées par le club.</li>
-      <li>
-        Consulter le
-        <a href="activites.html#planning">planning de la semaine</a>
-        pour choisir les créneaux disponibles.
-      </li>
-      <li>Contacter le club par e-mail pour demander une inscription.</li>
-      <li>Fournir les informations personnelles demandées par le club.</li>
-      <li>Attendre la confirmation de votre inscription.</li>
-    </ol>
+  <!-- En-tête commun -->
+  <header class="site-header">
+    <div class="container header-content">
 
-    <!-- Conditions -->
-    <h2>Conditions d'inscription</h2>
-
-    <ul>
-      <li>Être étudiant ou intéressé par les technologies informatiques.</li>
-      <li>Être motivé et prêt à apprendre.</li>
-      <li>Respecter les membres et les règles du club.</li>
-      <li>Participer aux activités selon ses disponibilités.</li>
-    </ul>
-
-    <p>
-      Pour toute information supplémentaire, contactez-nous par
-      <a href="mailto:club@tek-up.tn?subject=Demande%20d'inscription">
-        e-mail </a
-      >.
-    </p>
-
-    <hr />
-
-    <!-- Pied de page -->
-    <footer>
-      <a href="mailto:club@tek-up.tn?subject=Demande%20d'information">
-        Email
+      <a href="index.html" class="brand">
+        <img
+          src="images/logo.png"
+          alt="Logo TEK-UP Code Club"
+          width="80"
+          height="80"
+        >
+        <span>TEK-UP <strong>Code Club</strong></span>
       </a>
 
-      <br />
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li>
+            <a href="index.html">Accueil</a>
+          </li>
+          <li>
+            <a href="activites.html">Activités</a>
+          </li>
+          <li>
+            <a href="inscription.html" aria-current="page">Inscription</a>
+          </li>
+        </ul>
+      </nav>
 
-      <a href="tel:+21670000000">Téléphone</a>
+    </div>
+  </header>
 
-      <br />
+  <main id="top" class="container page-content">
 
-      <small>© 2026 IEEE — Tous droits réservés.</small>
-    </footer>
-  </body>
+    <!-- Introduction -->
+    <section class="page-intro">
+      <span class="eyebrow">Rejoignez notre communauté</span>
+
+      <h1>Inscription au TEK-UP Code Club</h1>
+
+      <p>
+        Rejoignez notre club pour développer vos compétences,
+        participer à des projets et découvrir de nouvelles technologies.
+      </p>
+    </section>
+
+    <!-- Formulaire -->
+    <section class="content-card registration-card">
+      <span class="eyebrow">Votre candidature</span>
+      <h2>Formulaire d'inscription</h2>
+
+      <p class="form-description">
+        Complétez les informations suivantes pour rejoindre notre club.
+        Les champs obligatoires sont indiqués.
+      </p>
+
+      <form action="merci.html" method="get">
+
+        <!-- Coordonnées -->
+        <fieldset>
+          <legend>Vos coordonnées</legend>
+
+          <p>
+            <label for="nom">Nom complet (obligatoire)</label>
+            <input
+              type="text"
+              id="nom"
+              name="nom"
+              required
+              minlength="3"
+              autocomplete="name"
+              placeholder="Votre nom complet"
+            >
+          </p>
+
+          <p>
+            <label for="email">E-mail (obligatoire)</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email"
+              placeholder="exemple@email.com"
+            >
+          </p>
+
+          <p>
+            <label for="tel">Téléphone (8 chiffres)</label>
+            <input
+              type="tel"
+              id="tel"
+              name="tel"
+              pattern="[0-9]{8}"
+              title="8 chiffres, sans espaces"
+              autocomplete="tel-national"
+              placeholder="Exemple : 20123456"
+            >
+          </p>
+
+          <p>
+            <label for="naissance">Date de naissance</label>
+            <input
+              type="date"
+              id="naissance"
+              name="naissance"
+              autocomplete="bday"
+            >
+          </p>
+        </fieldset>
+
+        <!-- Niveau d'études -->
+        <fieldset>
+          <legend>Niveau d'études</legend>
+
+          <div class="choice-list">
+            <p>
+              <input
+                type="radio"
+                id="niv-1"
+                name="niveau"
+                value="1ere"
+                required
+              >
+              <label for="niv-1">1re année</label>
+            </p>
+
+            <p>
+              <input
+                type="radio"
+                id="niv-2"
+                name="niveau"
+                value="2eme"
+              >
+              <label for="niv-2">2e année</label>
+            </p>
+
+            <p>
+              <input
+                type="radio"
+                id="niv-3"
+                name="niveau"
+                value="3eme"
+              >
+              <label for="niv-3">3e année et plus</label>
+            </p>
+          </div>
+        </fieldset>
+
+        <!-- Activités -->
+        <fieldset>
+          <legend>Activités qui vous intéressent</legend>
+
+          <div class="choice-list">
+            <p>
+              <input
+                type="checkbox"
+                id="act-ateliers"
+                name="activites"
+                value="ateliers"
+              >
+              <label for="act-ateliers">
+                Ateliers hebdomadaires
+              </label>
+            </p>
+
+            <p>
+              <input
+                type="checkbox"
+                id="act-hackathon"
+                name="activites"
+                value="hackathon"
+              >
+              <label for="act-hackathon">
+                Hackathon
+              </label>
+            </p>
+
+            <p>
+              <input
+                type="checkbox"
+                id="act-projets"
+                name="activites"
+                value="projets"
+              >
+              <label for="act-projets">
+                Projets collaboratifs
+              </label>
+            </p>
+          </div>
+        </fieldset>
+
+        <!-- Préférences -->
+        <fieldset>
+          <legend>Vos préférences</legend>
+
+          <p>
+            <label for="atelier">Atelier préféré</label>
+
+            <select id="atelier" name="atelier">
+              <option value="">-- Choisir --</option>
+
+              <optgroup label="Développement Web">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="js">JavaScript</option>
+              </optgroup>
+
+              <optgroup label="Programmation">
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+              </optgroup>
+            </select>
+          </p>
+
+          <p>
+            <label for="langage">Langage principal</label>
+
+            <input
+              type="text"
+              id="langage"
+              name="langage"
+              list="langages"
+              autocomplete="off"
+              placeholder="Choisir ou saisir un langage"
+            >
+
+            <datalist id="langages">
+              <option value="HTML"></option>
+              <option value="CSS"></option>
+              <option value="JavaScript"></option>
+              <option value="Python"></option>
+              <option value="Java"></option>
+            </datalist>
+          </p>
+
+          <p>
+            <label for="motivation">
+              Motivation (500 caractères max)
+            </label>
+
+            <textarea
+              id="motivation"
+              name="motivation"
+              rows="5"
+              cols="40"
+              maxlength="500"
+              placeholder="Présentez brièvement votre motivation..."
+            ></textarea>
+          </p>
+        </fieldset>
+
+        <!-- Règlement -->
+        <div class="regulation-box">
+          <input
+            type="checkbox"
+            id="reglement"
+            name="reglement"
+            value="accepte"
+            required
+          >
+
+          <label for="reglement">
+            J'accepte le
+            <a
+              href="docs/reglement.pdf"
+              target="_blank"
+              rel="noopener"
+            >règlement (PDF)</a>
+          </label>
+        </div>
+
+        <!-- Boutons -->
+        <div class="form-buttons">
+          <button type="submit" class="btn-primary">
+            Envoyer mon inscription
+          </button>
+
+          <button type="reset" class="btn-reset">
+            Effacer
+          </button>
+        </div>
+
+      </form>
+    </section>
+
+    <!-- Conditions -->
+    <section class="content-card conditions-card">
+      <span class="eyebrow">Avant de vous inscrire</span>
+      <h2>Conditions d'inscription</h2>
+
+      <ul class="conditions-list">
+        <li>
+          Être étudiant ou intéressé par les technologies informatiques.
+        </li>
+        <li>Être motivé et prêt à apprendre.</li>
+        <li>Respecter les membres et les règles du club.</li>
+        <li>Participer aux activités selon ses disponibilités.</li>
+      </ul>
+
+      <p>
+        Pour toute information supplémentaire, contactez-nous par
+        <a href="mailto:club@tek-up.tn?subject=Demande%20d%27inscription">
+          e-mail
+        </a>.
+      </p>
+    </section>
+
+    <p class="back-to-top">
+      <a href="#top">↑ Retour en haut</a>
+    </p>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <div>
+        <h2>TEK-UP Code Club</h2>
+
+        <address>
+          <p>
+            <a href="mailto:club@tek-up.tn?subject=Demande%20d%27information">
+              Email : club@tek-up.tn
+            </a>
+          </p>
+
+          <p>
+            <a href="tel:+21670000000">
+              Téléphone : +216 70 000 000
+            </a>
+          </p>
+        </address>
+      </div>
+
+      <small>© 2026 TEK-UP Code Club — Tous droits réservés.</small>
+
+    </div>
+  </footer>
+
+  <!--
+    EXPÉRIENCES
+
+    1. Formulaire vide :
+       Le navigateur bloque l'envoi et affiche un message
+       sur le premier champ obligatoire invalide.
+
+    2. URL :
+       merci.html?nom=...&email=...&tel=...&niveau=...
+
+       Un champ sans name n'est pas envoyé dans l'URL.
+       Chaque attribut name devient une clé.
+       Les cases cochées sont envoyées.
+       Les cases non cochées ne sont pas envoyées.
+
+    3. Sans required :
+       Le formulaire peut être envoyé avec des champs vides.
+       Le serveur doit toujours vérifier les données.
+
+    4. GET et POST :
+       GET place les données dans l'URL.
+       POST place les données dans le corps de la requête.
+       POST ne chiffre pas les données.
+       HTTPS est nécessaire pour le chiffrement.
+       La validation côté serveur reste obligatoire.
+  -->
+
+</body>
 </html>

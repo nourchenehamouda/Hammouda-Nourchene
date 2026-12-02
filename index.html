@@ -1,71 +1,201 @@
+
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Découvrez le club d'informatique TEK-UP Code Club : ateliers pratiques, projets collaboratifs et passion de la technologie."
-    />
-    <meta name="author" content="Maram Guenouati" />
-    <title>Accueil — TEK-UP Code Club</title>
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <body>
-    <!-- Menu commun -->
-    <ul>
-      <li><a href="index.html" aria-current="page">Accueil</a></li>
-      <li><a href="activites.html">Activités</a></li>
-      <li><a href="inscription.html">Inscription</a></li>
-    </ul>
+  <meta
+    name="description"
+    content="Découvrez le club d'informatique TEK-UP Code Club : ateliers pratiques, projets collaboratifs et passion de la technologie."
+  >
+  <meta name="author" content="Maram Guenouati">
 
-    <hr />
+  <title>Accueil — TEK-UP Code Club</title>
 
-    <h1>TEK-UP Code Club</h1>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-    <p id="slogan">
-      Ensemble pour innover :
-      <em><span lang="en">Learn, build, share.</span></em>
-    </p>
+<body>
 
-    <p>
-      Notre club réunit des étudiants passionnés de technologie pour apprendre
-      et créer ensemble. Nous encourageons la <strong>créativité</strong> et le
-      travail en équipe.
-    </p>
+  <!-- En-tête commun -->
+  <header class="site-header">
+    <div class="container header-content">
 
-    <p>
-      Le club est ouvert aux étudiants intéressés par l'informatique et les
-      nouvelles technologies. Nous utilisons le langage
-      <abbr title="HyperText Markup Language">HTML</abbr>
-      pour apprendre à créer des pages Web.
-    </p>
+      <a href="index.html" class="brand">
+        <img
+          src="images/logo.png"
+          alt="Logo TEK-UP Code Club"
+          width="80"
+          height="80"
+        >
+        <span>TEK-UP <strong>Code Club</strong></span>
+      </a>
+
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" aria-current="page">Accueil</a>
+          </li>
+          <li>
+            <a href="activites.html">Activités</a>
+          </li>
+          <li>
+            <a href="inscription.html">Inscription</a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="top" class="container page-content">
+
+    <!-- Présentation principale -->
+    <section class="hero-section">
+      <span class="eyebrow">Bienvenue dans notre communauté</span>
+
+      <h1>TEK-UP Code Club</h1>
+
+      <p id="slogan" class="hero-slogan">
+        Ensemble pour innover :
+        <em><span lang="en">Learn, build, share.</span></em>
+      </p>
+
+      <p class="hero-description">
+        Notre club réunit des étudiants passionnés de technologie pour
+        apprendre et créer ensemble. Nous encourageons la
+        <strong>créativité</strong> et le travail en équipe.
+      </p>
+
+      <p class="hero-description">
+        Le club est ouvert aux étudiants intéressés par l'informatique et les
+        nouvelles technologies. Nous utilisons le langage
+        <abbr title="HyperText Markup Language">HTML</abbr>
+        pour apprendre à créer des pages Web.
+      </p>
+
+      <div class="hero-actions">
+        <a href="inscription.html" class="btn-primary">Rejoindre le club</a>
+        <a href="activites.html" class="btn-secondary">Découvrir nos activités</a>
+      </div>
+    </section>
+
+    <!-- Vidéo de présentation -->
+    <section class="content-card video-section">
+      <span class="eyebrow">Notre univers</span>
+      <h2>Présentation du club</h2>
+
+      <p>
+        Découvrez notre communauté, nos projets et notre passion
+        pour les nouvelles technologies.
+      </p>
+
+      <video
+        controls
+        poster="images/poster.jpg"
+        preload="metadata"
+        width="640"
+      >
+        <source src="videos/presentation.mp4" type="video/mp4">
+
+        <track
+          src="videos/presentation-fr.vtt"
+          kind="captions"
+          srclang="fr"
+          label="Français"
+          default
+        >
+
+        Votre navigateur ne supporte pas la vidéo.
+        <a href="videos/presentation.mp4">Télécharger la vidéo</a>
+      </video>
+    </section>
 
     <!-- Pourquoi nous rejoindre -->
-    <h2>Pourquoi nous rejoindre ?</h2>
+    <section class="content-card">
+      <span class="eyebrow">Nos avantages</span>
+      <h2>Pourquoi nous rejoindre ?</h2>
 
-    <ul>
-      <li>Développer ses compétences en programmation.</li>
-      <li>Participer à des projets collaboratifs.</li>
-      <li>
-        Découvrir de nouvelles technologies et rencontrer d'autres étudiants.
-      </li>
-    </ul>
+      <ul class="benefits-list">
+        <li>
+          <strong>01.</strong>
+          Développer ses compétences en programmation.
+        </li>
+        <li>
+          <strong>02.</strong>
+          Participer à des projets collaboratifs.
+        </li>
+        <li>
+          <strong>03.</strong>
+          Découvrir de nouvelles technologies et rencontrer d'autres
+          étudiants.
+        </li>
+      </ul>
+    </section>
 
     <!-- Prochain rendez-vous -->
-    <h2>Prochain rendez-vous</h2>
+    <section class="event-card">
+      <div>
+        <span class="eyebrow">À noter dans votre agenda</span>
+        <h2>Prochain rendez-vous</h2>
 
-    <p>
-      Notre prochain événement aura lieu le
-      <time datetime="2026-12-15">15 décembre 2026</time>.
-    </p>
+        <p>
+          Notre prochain événement aura lieu le
+          <time datetime="2026-12-15">15 décembre 2026</time>.
+        </p>
 
-    <p>
-      Découvrez le programme et les étapes de notre
-      <a href="activites.html#hackathon">Hackathon</a>.
-    </p>
+        <p>
+          Découvrez le programme et les étapes de notre
+          <a href="activites.html#hackathon">Hackathon</a>.
+        </p>
+      </div>
 
-    <!-- Mot du président -->
+      <div class="event-date">
+        <span>DEC</span>
+        <strong>15</strong>
+        <span>2026</span>
+      </div>
+    </section>
+
+    
+<!-- Adresse et carte -->
+<section class="content-card location-section">
+  <span class="eyebrow">Nous trouver</span>
+  <h2>Où nous trouver ?</h2>
+
+  <p>
+    TEK-UP – École Supérieure Privée des Technologies et de l'Ingénierie<br>
+    08 Rue Newton, Chotrana II<br>
+    2088 Ariana, Tunisie
+  </p>
+
+  <iframe
+    title="Carte OpenStreetMap : localisation de TEK-UP à Ariana"
+    src="https://www.openstreetmap.org/export/embed.html?bbox=10.1800%2C36.8920%2C10.2000%2C36.9030&amp;layer=mapnik&amp;marker=36.89746%2C10.19019"
+    width="600"
+    height="400"
+    loading="lazy"
+    style="width:100%; max-width:100%; border:0; border-radius:18px;"
+  ></iframe>
+
+  <p>
+    <a
+      href="https://www.google.com/maps/search/?api=1&amp;query=36.89746%2C10.19019"
+      target="_blank"
+      rel="noopener"
+    >
+      Voir l'itinéraire vers TEK-UP
+    </a>
+  </p>
+</section>
+
+
+  </main>
+
+  <!-- Contenu complémentaire -->
+  <aside class="president-card container">
+    <span class="eyebrow">Notre vision</span>
     <h2>Le mot du président</h2>
 
     <blockquote>
@@ -75,30 +205,37 @@
       </p>
     </blockquote>
 
-    <p><strong>Le président du TEK-UP Code Club</strong></p>
-
-    <!-- Adresse -->
-    <h2>Où nous trouver ?</h2>
-
     <p>
-      123 Rue de l'Innovation<br />
-      Bâtiment B, Bureau 204<br />
-      1002 Tunis, Tunisie
+      <strong>Le président du TEK-UP Code Club</strong>
     </p>
+  </aside>
 
-    <!-- Pied de page -->
-    <footer>
-      <a href="mailto:club@tek-up.tn?subject=Demande%20d'information">
-        Email
-      </a>
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-content">
 
-      <br />
+      <div>
+        <h2>TEK-UP Code Club</h2>
 
-      <a href="tel:+21670000000">Téléphone</a>
+        <address>
+          <p>
+            <a href="mailto:club@tek-up.tn?subject=Demande%20d%27information">
+              Email : club@tek-up.tn
+            </a>
+          </p>
 
-      <br />
+          <p>
+            <a href="tel:+21670000000">
+              Téléphone : +216 70 000 000
+            </a>
+          </p>
+        </address>
+      </div>
 
-      <small>© 2026 IEEE — Tous droits réservés.</small>
-    </footer>
-  </body>
+      <small>© 2026 TEK-UP Code Club — Tous droits réservés.</small>
+
+    </div>
+  </footer>
+
+</body>
 </html>
