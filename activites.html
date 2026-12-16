@@ -44,72 +44,88 @@
       <ul>
         <li><a href="#ateliers">Ateliers hebdomadaires</a></li>
         <li><a href="#hackathon">Hackathon</a></li>
+        <li><a href="#sorties">Sorties</a></li>
         <li><a href="#planning">Planning de la semaine</a></li>
         <li><a href="#lexique">Lexique</a></li>
       </ul>
     </nav>
 
-    <article id="ateliers" class="activity-card">
-      <div class="activity-text">
-        <span class="eyebrow">Apprentissage pratique</span>
-        <h2>Ateliers hebdomadaires</h2>
+    <div class="grille-activites">
+
+      <article id="ateliers" class="activity-card">
+        <div class="activity-text">
+          <span class="eyebrow">Apprentissage pratique</span>
+          <h2>Ateliers hebdomadaires</h2>
+          <p>
+            Nous organisons des ateliers pratiques pour apprendre la
+            programmation, le développement web et les nouvelles technologies.
+            Ces séances permettent aux membres de progresser ensemble.
+          </p>
+        </div>
+
+        <figure>
+          <img src="images/atelier.png" alt="Des étudiants travaillent ensemble sur des exercices de programmation sur leurs ordinateurs." width="800" height="533" loading="lazy">
+          <figcaption>Un atelier hebdomadaire au club.</figcaption>
+        </figure>
+      </article>
+
+      <article id="hackathon" class="activity-card">
+        <div class="activity-text">
+          <span class="eyebrow">Innovation et créativité</span>
+          <h2>Hackathon</h2>
+          <p>
+            Le club organise un Hackathon durant lequel les participants
+            travaillent en équipe pour proposer des solutions innovantes
+            à des problèmes réels. C'est une occasion de mettre en pratique
+            leurs compétences et de présenter leurs idées.
+          </p>
+        </div>
+
+        <figure>
+          <img src="images/hackathon.png" alt="Des participants expliquent leur solution et échangent avec les membres du jury." width="800" height="533" loading="lazy">
+          <figcaption>Présentation finale du hackathon.</figcaption>
+        </figure>
+      </article>
+
+      <article id="sorties" class="activity-card carte-sorties">
+        <h2>Sorties</h2>
         <p>
-          Nous organisons des ateliers pratiques pour apprendre la
-          programmation, le développement web et les nouvelles technologies.
-          Ces séances permettent aux membres de progresser ensemble.
+          Le club organise des sorties pour visiter des entreprises et
+          assister à des événements technologiques.
         </p>
-      </div>
+      </article>
 
-      <figure>
-        <img
-          src="images/atelier.png"
-          alt="Des étudiants travaillent ensemble sur des exercices de programmation sur leurs ordinateurs."
-          width="800"
-          height="533"
-          loading="lazy"
-        >
-        <figcaption>Un atelier hebdomadaire au club.</figcaption>
-      </figure>
-    </article>
-
-    <article id="hackathon" class="activity-card">
-      <div class="activity-text">
-        <span class="eyebrow">Innovation et créativité</span>
-        <h2>Hackathon</h2>
-        <p>
-          Le club organise un Hackathon durant lequel les participants
-          travaillent en équipe pour proposer des solutions innovantes
-          à des problèmes réels. C'est une occasion de mettre en pratique
-          leurs compétences et de présenter leurs idées.
-        </p>
-      </div>
-
-      <figure>
-        <img
-          src="images/hackathon.png"
-          alt="Des participants expliquent leur solution et échangent avec les membres du jury."
-          width="800"
-          height="533"
-          loading="lazy"
-        >
-        <figcaption>Présentation finale du hackathon.</figcaption>
-      </figure>
-    </article>
+    </div>
 
     <section id="planning" class="content-card">
       <span class="eyebrow">Organisation</span>
       <h2>Planning de la semaine</h2>
 
-      <!-- Garde ici ton tableau de planning original. -->
-      <!-- table comme avant -->
+      <table>
+        <caption>Activités du club par jour</caption>
+        <thead>
+          <tr><th scope="col">Jour</th><th scope="col">Horaire</th><th scope="col">Activité</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lundi</td><td>14h - 16h</td><td>Atelier HTML / CSS</td></tr>
+          <tr><td>Mercredi</td><td>14h - 16h</td><td>Atelier de programmation</td></tr>
+          <tr><td>Vendredi</td><td>15h - 17h</td><td>Projets en équipe</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="lexique" class="content-card">
       <span class="eyebrow">Vocabulaire informatique</span>
       <h2>Lexique</h2>
 
-      <!-- Garde ici ton dl original. -->
-      <!-- dl comme avant -->
+      <dl>
+        <dt>HTML</dt>
+        <dd>Langage qui structure le contenu d’une page web.</dd>
+        <dt>CSS</dt>
+        <dd>Langage qui définit la mise en page et le style.</dd>
+        <dt>Hackathon</dt>
+        <dd>Événement où des équipes développent un projet en un temps limité.</dd>
+      </dl>
     </section>
 
     <p class="back-to-top">

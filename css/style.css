@@ -268,4 +268,63 @@ button[type="reset"] {
   background: transparent;
   color: var(--couleur-principale);
 }
+/* ---------- ANIMATION (TP5, étape 4) ---------- */
+
+/* la transition est sur l'état de départ */
+.grille-activites article {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.grille-activites article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(74, 4, 78, 0.25);
+}
+
+header nav a {
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+  color: var(--couleur-lien-pied);
+}
+.grille-activites article {
+  animation: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* ---------- ÉTAPE 1 : FLEXBOX ---------- */
+header .header-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.brand { display: flex; align-items: center; gap: 0.75rem; }
+header nav { margin-left: auto; }
+header nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+footer address { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
+footer address p { margin: 0; }
+
+/* ---------- ÉTAPE 2 : GRID ---------- */
+.grille-activites {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.grille-activites article,
+.grille-activites figure { margin: 0; }
+.carte-sorties { grid-column: 1 / -1; }
+
+/* ---------- ÉTAPE 3 : TÉLÉPHONE ---------- */
+#planning { overflow-x: auto; }
+iframe { max-width: 100%; }
+fieldset { min-width: 0; }
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.75rem; }
+  header nav { width: 100%; margin-left: 0; }
+}
+
 
